@@ -27,7 +27,17 @@ body {
   color: var(--text-default);
 }
 
-/* a {
-  text-decoration: none !important;
-  color: unset !important;
-} */
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+.formRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2.4rem;
+}
